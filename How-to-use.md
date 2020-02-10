@@ -9,6 +9,6 @@
 
 ![](https://raw.githubusercontent.com/Geek202/LookAtThat/master/images/2019-12-19_16.49.41.png)
 
-- It will show aditional information underneath for chests, blocks with inventories or modded blocks with custom behavior.
+- It will show aditional information underneath for chests, any blocks with inventories or modded blocks with custom behavior from the API.
 
 ![](https://raw.githubusercontent.com/Geek202/LookAtThat/master/images/2019-12-19_16.49.49.png)
